@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.databrickscfg
+.env
+*.token
+.databricks/
+.bundle/
+__pycache__/
+.venv/
+data/raw/
+*.ipynb_checkpoints
